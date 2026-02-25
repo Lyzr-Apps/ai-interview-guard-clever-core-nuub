@@ -1,0 +1,57 @@
+{
+  "agent_name": "Interview Evaluation Agent",
+  "agent_id": "699ebbe6346f4f61f76afc46",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "InterviewEvaluationResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "candidate_summary": { "type": "string" },
+          "overall_score": { "type": "number" },
+          "competency_scores": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "competency": { "type": "string" },
+                "score": { "type": "number" },
+                "feedback": { "type": "string" }
+              },
+              "required": ["competency", "score", "feedback"],
+              "additionalProperties": false
+            }
+          },
+          "integrity_assessment": {
+            "type": "object",
+            "properties": {
+              "integrity_score": { "type": "number" },
+              "violations_summary": { "type": "string" },
+              "severity_level": { "type": "string" }
+            },
+            "required": ["integrity_score", "violations_summary", "severity_level"],
+            "additionalProperties": false
+          },
+          "strengths": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "concerns": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "recommendation": { "type": "string" },
+          "recommendation_rationale": { "type": "string" },
+          "detailed_feedback": { "type": "string" }
+        },
+        "required": ["candidate_summary", "overall_score", "competency_scores", "integrity_assessment", "strengths", "concerns", "recommendation", "recommendation_rationale", "detailed_feedback"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "agent_name": "Interview Conductor Agent",
+  "agent_id": "699ebbe5dface63cd8b1d6b7",
+  "description": "Conducts structured adaptive interviews for the selected job role. Asks configured questions, generates contextual follow-ups based on candidate responses, manages interview flow and timing. Maintains professional conversational tone throughout.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "greeting": "string",
+    "current_question": "string",
+    "follow_up_questions": [
+      "string"
+    ],
+    "response_assessment": "string",
+    "interview_progress": "string",
+    "interview_status": "string",
+    "notes": "string",
+    "transcript_summary": "string"
+  },
+  "example_response": {
+    "greeting": "sample string",
+    "current_question": "sample string",
+    "follow_up_questions": [
+      "sample string"
+    ],
+    "response_assessment": "sample string",
+    "interview_progress": "sample string",
+    "interview_status": "sample string",
+    "notes": "sample string",
+    "transcript_summary": "sample string"
+  }
+}

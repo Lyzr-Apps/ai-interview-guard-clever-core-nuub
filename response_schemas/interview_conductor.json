@@ -1,0 +1,32 @@
+{
+  "agent_name": "Interview Conductor Agent",
+  "agent_id": "699ebbe5dface63cd8b1d6b7",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "InterviewConductorResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "greeting": { "type": "string" },
+          "current_question": { "type": "string" },
+          "follow_up_questions": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "response_assessment": { "type": "string" },
+          "interview_progress": { "type": "string" },
+          "interview_status": { "type": "string" },
+          "notes": { "type": "string" },
+          "transcript_summary": { "type": "string" }
+        },
+        "required": ["greeting", "current_question", "follow_up_questions", "response_assessment", "interview_progress", "interview_status", "notes", "transcript_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

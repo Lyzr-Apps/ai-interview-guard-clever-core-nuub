@@ -1,0 +1,58 @@
+{
+  "agent_name": "Interview Evaluation Agent",
+  "agent_id": "699ebbe6346f4f61f76afc46",
+  "description": "Analyzes completed interview transcripts along with integrity/cheating detection logs. Scores candidate responses against job requirements, flags integrity concerns, and generates a comprehensive evaluation report with hire/no-hire recommendation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_summary": "string",
+    "overall_score": "number",
+    "competency_scores": [
+      {
+        "competency": "string",
+        "score": "number",
+        "feedback": "string"
+      }
+    ],
+    "integrity_assessment": {
+      "integrity_score": "number",
+      "violations_summary": "string",
+      "severity_level": "string"
+    },
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "recommendation": "string",
+    "recommendation_rationale": "string",
+    "detailed_feedback": "string"
+  },
+  "example_response": {
+    "candidate_summary": "sample string",
+    "overall_score": 0,
+    "competency_scores": [
+      {
+        "competency": "sample string",
+        "score": 0,
+        "feedback": "sample string"
+      }
+    ],
+    "integrity_assessment": {
+      "integrity_score": 0,
+      "violations_summary": "sample string",
+      "severity_level": "sample string"
+    },
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "recommendation": "sample string",
+    "recommendation_rationale": "sample string",
+    "detailed_feedback": "sample string"
+  }
+}

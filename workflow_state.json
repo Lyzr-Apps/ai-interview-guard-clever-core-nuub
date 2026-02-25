@@ -1,0 +1,22 @@
+{
+  "agents": [
+    {
+      "name": "Interview Conductor Agent",
+      "agent_id": "699ebbe5dface63cd8b1d6b7",
+      "type": "independent",
+      "has_knowledge_base": true,
+      "rag_id": "699ebbbcb45a5c2df190a350"
+    },
+    {
+      "name": "Interview Evaluation Agent",
+      "agent_id": "699ebbe6346f4f61f76afc46",
+      "type": "independent",
+      "has_knowledge_base": true,
+      "rag_id": "699ebbbcb45a5c2df190a350"
+    }
+  ],
+  "knowledge_base": {
+    "name": "Interview Criteria Knowledge Base",
+    "rag_id": "699ebbbcb45a5c2df190a350"
+  }
+}
